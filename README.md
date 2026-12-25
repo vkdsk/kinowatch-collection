@@ -2,7 +2,7 @@
 
 # 🎬 Kino.watch Collection
 
-> Умный юзерскрипт для **Tampermonkey**, который автоматически ищет IMDb-ссылку на странице фильма, определяет всю кинематографическую коллекцию/франшизу через TMDB API, находит каждый фильм на сайте Kino.watch, исключает 3D-версии и выводит удобные кнопки навигации с русскими названиями и подсветкой текущей страницы.
+> Умный юзерскрипт для **Tampermonkey**, который автоматически ищет IMDb-ссылку на странице фильма, определяет всю кинематографическую коллекцию/франшизу через TMDB API или HDRezka, находит каждый фильм на сайте Kino.watch, исключает 3D-версии и выводит удобные кнопки навигации с русскими названиями и подсветкой текущей страницы.
 
 [![Tampermonkey](https://img.shields.io/badge/Tampermonkey-Supported-052e40?style=for-the-badge&logo=tampermonkey)](https://www.tampermonkey.net/)
 [![Violentmonkey](https://img.shields.io/badge/Violentmonkey-Supported-3273dc?style=for-the-badge)](https://violentmonkey.github.io/)
